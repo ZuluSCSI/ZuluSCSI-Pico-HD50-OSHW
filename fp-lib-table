@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ZuluSCSI_Pico_HD50")(type "KiCad")(uri "${KIPRJMOD}/ZuluSCSI_Pico_HD50.pretty")(options "")(descr ""))
+)
